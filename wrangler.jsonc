@@ -1,7 +1,6 @@
 {
   "name": "twc",
   "compatibility_date": "2026-12-31",
-  // Static website files are stored in public/.
   "assets": {
     "directory": "./public"
   }
